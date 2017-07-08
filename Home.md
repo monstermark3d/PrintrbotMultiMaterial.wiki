@@ -2,7 +2,6 @@ Welcome to the PrintrbotMultiMaterial wiki!
 
 ![Y-Adapter ](https://github.com/monstermark3d/PrintrbotMultiMaterial/blob/master/images/YAdapter.jpg)
 
-Nuts from ACE Hardware 1/8 [http://www.acehardware.com/product/index.jsp?productId=22307116&cp=12550829.12550830.2632231.2632299.2632313](Lamp Nuts);
 
 
 * [Lamp Nuts](http://www.acehardware.com/product/index.jsp?productId=22307116&cp=12550829.12550830.2632231.2632299.2632313)
